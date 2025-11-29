@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+paddlepaddle
+paddleocr
+python-multipart
+pydantic
+opencv-python
+Pillow
+pdf2image
+numpy
